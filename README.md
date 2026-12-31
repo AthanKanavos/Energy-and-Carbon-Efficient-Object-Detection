@@ -4,7 +4,7 @@ Experimental implementations and numerical results for evaluating object detecti
 
 ## Publication
 
-**Energy- and Carbon-Aware Benchmarking of YOLO11 for Sustainable Object Detection**
+**Energy and Carbon Efficiency of Lightweight YOLO-Based Object Detection**
 
 **Authors:** Athanasios Kanavos and Theofanis Aravanis
 
